@@ -1,0 +1,17 @@
+[component]
+name = "sha256sum"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SHA-256 checksum tool: streaming hash, --check verify mode, --tag BSD format, binary/text modes"
+upstream = []
+
+[contract]
+provides = ["sha256sum","sigmaos-sha256sum"]
+depends_on = []
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
