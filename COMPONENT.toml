@@ -1,17 +1,17 @@
 [component]
-name = "sha256sum"
+name = "SigmaOS-sha256sum"
 tier = 1
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SHA-256 checksum tool: streaming hash, --check verify mode, --tag BSD format, binary/text modes"
+description = "SHA-256 checksum tool: streaming hash, --check verify mode, --tag BSD format; GNU sha256sum byte-compatible"
 upstream = []
 
 [contract]
-provides = ["sha256sum","sigmaos-sha256sum"]
+provides = ["sigmaos-sha256sum", "sha256sum"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "14 tests green; FIPS vectors; byte-identical vs GNU sha256sum; check-mode interop both directions"
+next_milestone = "GitHub publication (rate-limit pending)"
