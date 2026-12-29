@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-sha256sum
+# STATUS — SigmaOS-sha256sum
 
 ## State
 
