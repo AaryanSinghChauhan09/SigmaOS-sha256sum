@@ -1,4 +1,4 @@
-# SigmaOS-sha256sum
+# SigmaOS-SigmaOS-sha256sum
 
 SHA-256 checksum tool for SigmaOS — clean-room Rust implementation
 of FIPS 180-4 with GNU `sha256sum`-compatible CLI.
