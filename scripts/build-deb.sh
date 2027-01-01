@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS sha256sum component — SHA-256 checksum tool
- SigmaOS sha256sum component — SHA-256 checksum tool
+ SigmaOS component: SigmaOS sha256sum component — SHA-256 checksum tool
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
