@@ -1,6 +1,7 @@
 ## SigmaOS-sha256sum
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-sha256sum — Development Plan
 - [sha256sum_Wiki](sha256sum_Wiki.md) — SigmaOS-sha256sum Component Wiki
 
 ## Fleet
